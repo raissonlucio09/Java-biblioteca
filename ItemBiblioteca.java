@@ -1,5 +1,7 @@
-// Classe mãe de tudo que pode ser emprestado na biblioteca.
-// Livro e Revista herdam dela.
+// Classe mãe de tudo que pode ser emprestado
+// Livro e Revista herdam dela
+
+
 public abstract class ItemBiblioteca {
 
     private String titulo;
@@ -24,7 +26,8 @@ public abstract class ItemBiblioteca {
         return emprestado;
     }
 
-    // Empresta o item, se ele estiver disponível
+
+    //empresta o item, se estiver disponível
     public void emprestar() {
         if (emprestado) {
             System.out.println("Esse item já está emprestado!");
@@ -33,13 +36,15 @@ public abstract class ItemBiblioteca {
         }
     }
 
-    // Devolve o item pra biblioteca
+
+    //devolve o item pra biblioteca
     public void devolver() {
         emprestado = false;
     }
 
-    // Cada tipo de item tem seu prazo e sua descrição,
-    // por isso esses métodos são abstratos (quem herda é que define).
+
+    //cada tipo de item tem seu prazo e sua descricao
+    // por isso sao abstratos
     public abstract int getPrazoEmprestimoDias();
 
     public abstract String getDescricao();
