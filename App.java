@@ -1,4 +1,5 @@
-// Programa principal: cria um livro e uma revista e mostra o catálogo.
+//cria um livro e uma revista e mostra o catálogo
+
 public class App {
 
     public static void main(String[] args) {
