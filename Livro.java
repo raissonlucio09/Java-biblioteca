@@ -1,4 +1,5 @@
-// Livro herda de ItemBiblioteca e tem o autor como informação a mais.
+//livvro herda de ItemBiblioteca e tem o autor como informação a mais
+
 public class Livro extends ItemBiblioteca {
 
     private String autor;
@@ -12,7 +13,8 @@ public class Livro extends ItemBiblioteca {
         return autor;
     }
 
-    // Livro pode ficar emprestado por 14 dias
+
+    //fica emprestado por 14 dias
     @Override
     public int getPrazoEmprestimoDias() {
         return 14;
