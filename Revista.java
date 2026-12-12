@@ -1,4 +1,6 @@
-// Revista também herda de ItemBiblioteca, mas tem edição no lugar do autor.
+//revista tambem herda de ItemBiblioteca, mas tem edição no lugar do autor
+
+
 public class Revista extends ItemBiblioteca {
 
     private int edicao;
@@ -12,7 +14,9 @@ public class Revista extends ItemBiblioteca {
         return edicao;
     }
 
-    // Revista só pode ficar emprestada por 7 dias
+
+
+    //revista fica emprestada por 7 dias
     @Override
     public int getPrazoEmprestimoDias() {
         return 7;
