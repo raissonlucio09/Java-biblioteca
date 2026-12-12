@@ -22,14 +22,11 @@ Os pilares da POO no projeto:
 
 Precisa do Java instalado. Na pasta do projeto, abra o terminal (Prompt de Comando no Windows) e rode:
 
-```
 javac *.java
 java App
-```
 
 ## Saída do programa
 
-```
 === Catálogo da biblioteca ===
 Livro: Clean Code, de Robert C. Martin (2008)
 Prazo de empréstimo: 14 dias
@@ -40,4 +37,3 @@ Revista: Java Magazine, edição 123 (2024)
 Prazo de empréstimo: 7 dias
 Status após empréstimo: emprestado
 Status final: disponível
-```
